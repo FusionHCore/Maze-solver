@@ -1,13 +1,8 @@
-maze = [
-    ['A', '.', '#', 'B', '.', '.', '.'],
-    ['.', '.', '#', '.', '#', '#', '.'],
-    ['#', '.', '.', '.', '.', '#', '.'],
-    ['.', '.', '#', '#', '.', '#', '.'],
-    ['.', '#', '.', '.', '.', '.', '.'],
-    ['.', '#', '.', '#', '#', '#', '.'],
-    ['.', '.', '.', '.', '.', '.', '.']
-]
+def load_maze(maze_file):
+    with open(maze_file) as f:
+        return [list(line.rstrip("\n")) for line in f if line.strip()]
 
+maze = load_maze("maze.txt")
 
 class frontier:
     
